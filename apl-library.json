@@ -1,0 +1,20 @@
+{
+  "name": "kaldi_native_fbank",
+  "package": "kaldi_native_fbank",
+  "version": "1.0.0",
+  "title": "مكتبة kaldi_native_fbank — مكتبة kaldi_native_fbank للغة APL للغة APL",
+  "description": "مكتبة kaldi_native_fbank للغة APL. كلمات عربية للغة APL تلف حزمة kaldi_native_fbank.",
+  "entry": "kaldi_native_fbank_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kaldi_native_fbank"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kaldi_native_fbank"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kaldi_native_fbank"
+}
