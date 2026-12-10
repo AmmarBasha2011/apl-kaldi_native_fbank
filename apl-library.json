@@ -3,7 +3,7 @@
  "package": "kaldi_native_fbank",
  "version": "1.0.0",
  "title": "مكتبة kaldi_native_fbank للغة APL",
- "description": "مكتبة kaldi_native_fbank للغة APL. كلمات عربية للغة APL تلف حزمة kaldi_native_fbank.",
+ "description": "استخراج سمات الصوت لنماذج Kaldi بأسماء عربية: تحويل ستافت قصير المدى ومعالجة النغمة.",
  "entry": "kaldi_native_fbank_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
